@@ -19,6 +19,14 @@ One command runs the full pass on an isolated branch: it reads the ticket, decom
 
 [example-run/](example-run/) shows what a simulated `/agenticqa` run produces: terminal output, a full report, and a draft ticket comment. All values are invented. Read it before reviewing a real run.
 
+### Walkthrough video
+
+A 48-second walkthrough of the simulated run (pipeline, suite output, per-AC verdicts, guardrails).
+
+<video src="example-run/agenticqa-walkthrough.mp4" controls width="100%"></video>
+
+If the player does not load, open [agenticqa-walkthrough.mp4](example-run/agenticqa-walkthrough.mp4) directly.
+
 ## Repository layout
 
 ```
